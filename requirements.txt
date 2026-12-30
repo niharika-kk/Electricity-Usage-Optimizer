@@ -1,0 +1,29 @@
+
+fastapi
+uvicorn[standard]
+sqlalchemy
+psycopg2-binary
+psycopg[binary]
+alembic
+python-dotenv
+pydantic
+pydantic-settings
+email-validator
+PyJWT
+pwdlib[argon2]
+python-multipart
+
+# Development and testing tools
+pre-commit
+ruff
+pytest
+pytest-cov
+httpx
+# AI/ML and Data Engineering
+pandas
+numpy
+matplotlib
+seaborn
+jupyter
+scikit-learn==1.9.1
+joblib

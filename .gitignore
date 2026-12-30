@@ -1,6 +1,12 @@
-# Python cache files
+# Environment variables and secrets
+.env
+.env.*
+
+# Python
 __pycache__/
 *.py[cod]
+*.pyd
+*.so
 
 # Virtual environments
 venv/
@@ -8,31 +14,16 @@ venv/
 virenv/
 env/
 
-# Environment variables and secrets
-.env
-.env.*
-!.env.example
-
 # Testing and tooling
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
 .coverage
+coverage.xml
 htmlcov/
 
 # Jupyter notebooks
 .ipynb_checkpoints/
-
-# Machine learning artifacts
-models/
-artifacts/
-data/raw/
-data/processed/
-*.pkl
-*.joblib
-*.h5
-*.pt
-*.pth
 
 # Logs and temporary files
 *.log
@@ -49,6 +40,9 @@ temp/
 Thumbs.db
 desktop.ini
 
-# Frontend dependencies, if applicable
+# Database backup
+sonar_backup.mv.db
+
+# Frontend dependencies
 node_modules/
 npm-debug.log*
